@@ -1,0 +1,7 @@
+.env
+snapshots/
+exports/
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
